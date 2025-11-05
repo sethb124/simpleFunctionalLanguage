@@ -1,0 +1,24 @@
+start
+    : 'unbind' ID ( '(' arg_list ')' )?
+    | func_decl
+    | expr
+
+func_decl
+    : ID '(' arg_list ')' ASSIGN expr
+
+arg_list
+    : expr (',' expr)*
+
+expr
+    : ID ASSIGN expr
+    | term ((ADD | SUB) term)*
+
+term
+    : factor ((MUL | DIV) factor)*
+
+factor
+    : ID '(' arg_list ')'
+    | ID
+    | NUM
+    | SUB factor
+    | '(' expr ')'

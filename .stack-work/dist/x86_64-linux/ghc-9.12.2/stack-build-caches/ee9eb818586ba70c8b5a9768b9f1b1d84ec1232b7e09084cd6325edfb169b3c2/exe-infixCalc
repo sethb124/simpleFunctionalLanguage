@@ -1,0 +1,10 @@
+/home/seth/Documents/Code/Haskell/calculator/infixCalc.cabal:
+  hash: a5e2022c0a48e0a58ff6056369714084c22992cfe6e844dfbfe3e4d9f2f14db7
+/home/seth/Documents/Code/Haskell/calculator/src/Interpreter.hs:
+  hash: 035ea9e35e3d846456b288d782c9088e3a8cfd1abf50590840c1e5a5d464187f
+/home/seth/Documents/Code/Haskell/calculator/src/Lexer.hs:
+  hash: 96b21994df5e6f0c683320068a4813066bb2a175cadb33714b4d0c9bb8f9a7fe
+/home/seth/Documents/Code/Haskell/calculator/src/Main.hs:
+  hash: d93a57b7e0d66beb60d00e1566a30ab5c9f7d8321b3b25c466460481fdfd7609
+/home/seth/Documents/Code/Haskell/calculator/src/Parser.hs:
+  hash: 46775618ca04959c35fe53ed85f3ac6765b8478dfa642d7fe1154194fdb1d528

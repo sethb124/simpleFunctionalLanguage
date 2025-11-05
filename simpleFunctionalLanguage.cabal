@@ -1,0 +1,20 @@
+cabal-version:      3.4
+name:               simpleFunctionalLanguage
+version:            0.1.0.0
+license:            GPL-3.0-or-later
+license-file:       LICENSE
+author:             Seth Baur
+maintainer:         baurseth@proton.me
+category:           Math
+build-type:         Simple
+extra-doc-files:    CHANGELOG.md
+common warnings
+    ghc-options: -Wall
+
+executable infixCalc
+    import:           warnings
+    main-is:          Main.hs
+    other-modules:    Lexer, Parser, Interpreter
+    build-depends:    base, containers, mtl, transformers
+    hs-source-dirs:   src
+    default-language: GHC2021
